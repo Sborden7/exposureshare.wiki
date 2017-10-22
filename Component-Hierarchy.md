@@ -6,7 +6,7 @@
         * Footer
 
 # NavBar
-*NavBar
+* NavBar
     * Components
         * SessionButtonsContainer + SessionButtons
             State: session

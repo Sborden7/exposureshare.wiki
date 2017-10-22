@@ -9,7 +9,7 @@
 * NavBar
     * Components
         * SessionButtonsContainer + SessionButtons
-            State: session
+            * State: session
 
 # Photos
 * PhotoIndexContainer + PhotoIndex

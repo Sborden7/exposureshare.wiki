@@ -1,6 +1,6 @@
 # MVP List
 
-EXPOSUREShare, a 500px clone, is a social media application that allows users to publicly share photographs which can be viewed and liked by other users. Users are able to follow other users to have photographs by those users appear in their home feed.
+EXPOSUREShare, a 500px clone, is a social media application that allows users to publicly share photos which can be viewed and liked by other users. Users are able to follow other users to have photographs by those users appear in their home feed.
 
 **1. New account creation, login, and guest/demo login**  
 
@@ -8,7 +8,7 @@ EXPOSUREShare, a 500px clone, is a social media application that allows users to
  
 **3. Hosting on Heroku**  
 
-**4. Post pictures**
+**4. Photos**
 
 * Users can create, view (index and show), and edit photos
 * Adequate styling

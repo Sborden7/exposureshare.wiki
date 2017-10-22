@@ -5,7 +5,7 @@ EXPOSUREShare, a 500px clone, is a social media application that allows users to
 **1. New account creation, login, and guest/demo login**
 **2. Production README**
 **3. Hosting on Heroku**
-**4. Post pictures**
+**4. Post pictures** 
     * Users can create, view (index and show), and edit photos
     * Adequate styling
     * Smooth, bug-free navigation

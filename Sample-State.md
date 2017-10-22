@@ -1,4 +1,4 @@
- {
+    {
       entities: {
         photos: {
           1: {
@@ -60,18 +60,19 @@
             id: 21,
             username: "Sborden27",
             img_url: "http://myprofpic.jpg"
+            galleries: [11]
             photos: [2, 3]
           },
           22: {
             id: 22,
             username: "Rando666",
             img_url: "http://myprofpic666.jpg"
+            galleries: []
             photos: [1, 4]
           }
         },
         ui: {,
           loading: true/false (display bar with infinity symbol if true)
-          logged_in? true/false,
           nav_status: following, activity, notification, liked, stats
         },
         errors: {
@@ -84,6 +85,7 @@
           username: "Sborden27",
           session_token: integer,
           password_digest: string
+          logged_in? true/false,
         }
       }
     }

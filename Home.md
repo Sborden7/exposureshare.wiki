@@ -1,4 +1,4 @@
-Welcome to the EXPOSUREShare wiki! This Wiki includes:
+Welcome to the EXPOSUREShare wiki! This wiki includes:
 
 * MVP List
 * Database Schema

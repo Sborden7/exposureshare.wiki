@@ -47,27 +47,18 @@
           author_id: 22
           }
         },
-        galleries: {
-          11: {
-            id: 11,
-            user_id: 22,
-            gallery_name: "Room With A View",
-            photo_ids: [1, 2, 3]
-          }
-        },
+        
         users: {
           21: {
             id: 21,
             username: "Sborden27",
             img_url: "http://myprofpic.jpg"
-            galleries: [11]
             photos: [2, 3]
           },
           22: {
             id: 22,
             username: "Rando666",
             img_url: "http://myprofpic666.jpg"
-            galleries: []
             photos: [1, 4]
           }
         },

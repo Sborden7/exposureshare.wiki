@@ -1,17 +1,20 @@
-# Functional Component Hierarchy
+# React Component Hierarchy
+
+## Functional Component Hierarchy
+
 * Root
     * App
         * NavBar
         * Feed
         * SideBar
 
-# NavBar
+## NavBar
 * NavBar
     * Components
         * SessionButtonsContainer + SessionButtons
             * State: session
 
-# Photos
+## Photos
 * PhotoIndexContainer + PhotoIndex
     * Route: /#/photodashboard
     * State: photos, users
@@ -31,7 +34,7 @@
     * Route: /#/photos/new
     * State: errors.photoForm
 
-# Session
+## Session
 * SessionFormContainer + SessionForm
     * Route: /#/login and /#/signup
     * State: errors.login

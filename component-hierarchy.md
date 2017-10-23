@@ -2,8 +2,8 @@
 * Root
     * App
         * NavBar
-        * MainPage
-        * Footer
+        * Feed
+        * SideBar
 
 # NavBar
 * NavBar
@@ -13,7 +13,7 @@
 
 # Photos
 * PhotoIndexContainer + PhotoIndex
-    * Route: /#/dashboard
+    * Route: /#/photodashboard
     * State: photos, users
     * Components:
         * PhotoIndexItem
